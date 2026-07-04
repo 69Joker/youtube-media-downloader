@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# YouTube Downloader Web GUI Launcher
+SCRIPT_DIR="/Users/ramitkarmakar/Developer/youtube"
+VENV_PYTHON="$SCRIPT_DIR/venv/bin/python"
+WEB_APP="$SCRIPT_DIR/yt_downloader_web.py"
+
+# Run the web GUI
+"$VENV_PYTHON" "$WEB_APP"
